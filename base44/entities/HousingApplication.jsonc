@@ -1,0 +1,90 @@
+{
+  "name": "HousingApplication",
+  "type": "object",
+  "properties": {
+    "full_name": {
+      "type": "string",
+      "title": "Full Name"
+    },
+    "email": {
+      "type": "string",
+      "format": "email",
+      "title": "Email"
+    },
+    "phone": {
+      "type": "string",
+      "title": "Phone"
+    },
+    "current_city_state": {
+      "type": "string",
+      "title": "Current City / State"
+    },
+    "applicant_type": {
+      "type": "string",
+      "title": "Applicant Type",
+      "enum": [
+        "Medical Professional",
+        "Traveling Worker",
+        "Individual Relocating for Work",
+        "Family in Transition",
+        "Sojourner",
+        "Ministry-Connected Participant",
+        "Referral-Based Guest",
+        "Other"
+      ]
+    },
+    "desired_move_in_date": {
+      "type": "string",
+      "format": "date",
+      "title": "Desired Move-In Date"
+    },
+    "expected_length_of_stay": {
+      "type": "string",
+      "title": "Expected Length of Stay"
+    },
+    "number_of_occupants": {
+      "type": "number",
+      "title": "Number of Occupants"
+    },
+    "housing_reason": {
+      "type": "string",
+      "title": "Housing Reason"
+    },
+    "housing_need_details": {
+      "type": "string",
+      "title": "Housing Need Details"
+    },
+    "has_referral": {
+      "type": "boolean",
+      "title": "Has Referral"
+    },
+    "referral_name": {
+      "type": "string",
+      "title": "Referral Name / Organization"
+    },
+    "consent": {
+      "type": "boolean",
+      "title": "Consent"
+    },
+    "status": {
+      "type": "string",
+      "title": "Status",
+      "enum": [
+        "new",
+        "reviewing",
+        "contacted",
+        "approved",
+        "declined",
+        "archived"
+      ],
+      "default": "new"
+    }
+  },
+  "required": [
+    "full_name",
+    "email",
+    "phone",
+    "applicant_type",
+    "consent"
+  ]
+}

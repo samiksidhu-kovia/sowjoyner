@@ -1,0 +1,48 @@
+{
+  "name": "ResourceRequest",
+  "type": "object",
+  "properties": {
+    "full_name": {
+      "type": "string",
+      "title": "Full Name"
+    },
+    "email": {
+      "type": "string",
+      "format": "email",
+      "title": "Email"
+    },
+    "phone": {
+      "type": "string",
+      "title": "Phone"
+    },
+    "support_type": {
+      "type": "string",
+      "title": "Type of Support Needed"
+    },
+    "need_details": {
+      "type": "string",
+      "title": "Need Details"
+    },
+    "connected_with_sba": {
+      "type": "boolean",
+      "title": "Connected with SBA"
+    },
+    "status": {
+      "type": "string",
+      "title": "Status",
+      "enum": [
+        "new",
+        "reviewing",
+        "contacted",
+        "approved",
+        "declined",
+        "archived"
+      ],
+      "default": "new"
+    }
+  },
+  "required": [
+    "full_name",
+    "email"
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "name": "JobPosting",
+  "type": "object",
+  "properties": {
+    "title": {
+      "type": "string",
+      "title": "Job Title"
+    },
+    "category": {
+      "type": "string",
+      "title": "Category",
+      "enum": [
+        "Administrative & Office",
+        "Customer Service",
+        "Sales & Marketing",
+        "Insurance Professionals",
+        "Logistics & Transportation",
+        "Warehouse",
+        "Hospitality",
+        "Skilled Trades",
+        "Healthcare Support",
+        "Remote Professionals",
+        "Seasonal Labor"
+      ]
+    },
+    "location": {
+      "type": "string",
+      "title": "Location"
+    },
+    "work_type": {
+      "type": "string",
+      "title": "Work Type",
+      "enum": [
+        "Full-Time",
+        "Part-Time",
+        "Contract",
+        "Temporary",
+        "Remote",
+        "Seasonal"
+      ]
+    },
+    "experience_level": {
+      "type": "string",
+      "title": "Experience Level"
+    },
+    "description": {
+      "type": "string",
+      "title": "Description"
+    },
+    "requirements": {
+      "type": "string",
+      "title": "Requirements"
+    },
+    "status": {
+      "type": "string",
+      "title": "Status",
+      "enum": [
+        "active",
+        "paused",
+        "closed"
+      ],
+      "default": "active"
+    }
+  },
+  "required": [
+    "title",
+    "category",
+    "location",
+    "work_type"
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "name": "PartnerInquiry",
+  "type": "object",
+  "properties": {
+    "organization_name": {
+      "type": "string",
+      "title": "Organization Name"
+    },
+    "contact_name": {
+      "type": "string",
+      "title": "Contact Name"
+    },
+    "email": {
+      "type": "string",
+      "format": "email",
+      "title": "Email"
+    },
+    "phone": {
+      "type": "string",
+      "title": "Phone"
+    },
+    "website": {
+      "type": "string",
+      "title": "Website"
+    },
+    "partnership_type": {
+      "type": "string",
+      "title": "Partnership Type"
+    },
+    "partnership_details": {
+      "type": "string",
+      "title": "Partnership Details"
+    },
+    "status": {
+      "type": "string",
+      "title": "Status",
+      "enum": [
+        "new",
+        "reviewing",
+        "contacted",
+        "approved",
+        "declined",
+        "archived"
+      ],
+      "default": "new"
+    }
+  },
+  "required": [
+    "organization_name",
+    "contact_name",
+    "email"
+  ]
+}

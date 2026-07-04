@@ -1,0 +1,262 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 0 0% 100%;
+    --foreground: 0 0% 11%;
+    --card: 0 0% 100%;
+    --card-foreground: 0 0% 11%;
+    --popover: 0 0% 100%;
+    --popover-foreground: 0 0% 11%;
+    --primary: 152 43% 21%;
+    --primary-foreground: 0 0% 100%;
+    --secondary: 40 4% 94%;
+    --secondary-foreground: 0 0% 11%;
+    --muted: 40 4% 94%;
+    --muted-foreground: 0 0% 45%;
+    --accent: 43 64% 52%;
+    --accent-foreground: 0 0% 100%;
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 0 0% 98%;
+    --border: 36 18% 88%;
+    --input: 36 18% 88%;
+    --ring: 152 43% 21%;
+    --chart-1: 152 43% 21%;
+    --chart-2: 220 66% 15%;
+    --chart-3: 43 64% 52%;
+    --chart-4: 30 19% 46%;
+    --chart-5: 93 21% 64%;
+    --radius: 0.75rem;
+    --font-heading: 'Playfair Display', Georgia, serif;
+    --font-body: 'Poppins', ui-sans-serif, system-ui, sans-serif;
+    --font-display: 'Playfair Display', Georgia, serif;
+    --font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+    --sidebar-background: 0 0% 98%;
+    --sidebar-foreground: 240 5.3% 26.1%;
+    --sidebar-primary: 152 43% 21%;
+    --sidebar-primary-foreground: 0 0% 98%;
+    --sidebar-accent: 240 4.8% 95.9%;
+    --sidebar-accent-foreground: 240 5.9% 10%;
+    --sidebar-border: 220 13% 91%;
+    --sidebar-ring: 152 43% 21%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+  body {
+    @apply bg-background text-foreground font-body;
+    color: #2D2D2D;
+  }
+  h1, h2, h3, h4, h5, h6 {
+    font-family: var(--font-heading);
+  }
+}
+
+/* SBA Brand Utilities */
+.bg-sba-cream { background-color: #F6F3EB; }
+.bg-sba-forest { background-color: #1E4D34; }
+.bg-sba-navy { background-color: #0D1B3D; }
+.bg-sba-gold { background-color: #D4AF37; }
+.bg-sba-sage { background-color: #A7B98D; }
+.bg-sba-taupe { background-color: #8C7A60; }
+
+.text-sba-forest { color: #1E4D34; }
+.text-sba-navy { color: #0D1B3D; }
+.text-sba-gold { color: #D4AF37; }
+.text-sba-sage { color: #A7B98D; }
+.text-sba-taupe { color: #8C7A60; }
+.text-sba-cream { color: #F6F3EB; }
+.text-sba-charcoal { color: #2D2D2D; }
+
+.border-sba-forest { border-color: #1E4D34; }
+.border-sba-gold { border-color: #D4AF37; }
+.border-sba-sage { border-color: #A7B98D; }
+.border-sba-taupe { border-color: #8C7A60; }
+.border-sba-cream { border-color: #E8E3D8; }
+
+.btn-sba-primary {
+  @apply px-6 py-3 rounded-lg font-body font-semibold text-sm text-white transition-all duration-200;
+  background-color: #1E4D34;
+}
+.btn-sba-primary:hover {
+  background-color: #163b28;
+  transform: translateY(-2px);
+}
+
+.btn-sba-secondary {
+  @apply px-6 py-3 rounded-lg font-body font-semibold text-sm text-white transition-all duration-200;
+  background-color: #D4AF37;
+}
+.btn-sba-secondary:hover {
+  background-color: #c09e2f;
+  transform: translateY(-2px);
+}
+
+.btn-sba-outline {
+  @apply px-6 py-3 rounded-lg font-body font-semibold text-sm bg-white transition-all duration-200;
+  color: #1E4D34;
+  border: 2px solid #1E4D34;
+}
+.btn-sba-outline:hover {
+  background-color: #f0ede5;
+  transform: translateY(-2px);
+}
+
+.sba-card {
+  @apply bg-white rounded-2xl p-6 transition-all duration-200;
+  border: 1px solid #E8E3D8;
+  box-shadow: 0 1px 3px rgba(0,0,0,0.04);
+}
+.sba-card:hover {
+  box-shadow: 0 12px 28px rgba(0,0,0,0.10);
+  transform: translateY(-3px);
+}
+
+.sba-section {
+  @apply py-16 md:py-24 px-4;
+}
+
+.sba-container {
+  @apply max-w-6xl mx-auto;
+}
+
+.sba-label {
+  @apply text-xs font-body font-semibold uppercase tracking-widest mb-3;
+  color: #D4AF37;
+}
+
+.sba-heading {
+  @apply text-3xl md:text-4xl lg:text-5xl font-heading font-bold leading-tight;
+}
+
+.sba-gold-line {
+  width: 48px;
+  height: 3px;
+  background-color: #D4AF37;
+  border-radius: 2px;
+}
+
+.sba-input {
+  @apply w-full px-4 py-3 rounded-lg font-body text-sm transition-all duration-200;
+  border: 1px solid #E8E3D8;
+  background: white;
+  color: #2D2D2D;
+}
+.sba-input:focus {
+  outline: none;
+  border-color: #1E4D34;
+  box-shadow: 0 0 0 3px rgba(30, 77, 52, 0.08);
+}
+.sba-input::placeholder {
+  color: #8C7A60;
+  opacity: 0.6;
+}
+
+/* SBA Micro-interactions */
+.sba-img-hover { overflow: hidden; }
+.sba-img-hover img {
+  transition: transform 220ms cubic-bezier(0.22, 0.61, 0.36, 1);
+  will-change: transform;
+}
+.sba-img-hover:hover img {
+  transform: scale(1.02);
+}
+
+.sba-link {
+  text-decoration: none;
+  background-image: linear-gradient(#D4AF37, #D4AF37);
+  background-size: 0% 1.5px;
+  background-repeat: no-repeat;
+  background-position: 0 100%;
+  transition: background-size 200ms cubic-bezier(0.22, 0.61, 0.36, 1);
+  padding-bottom: 1px;
+}
+.sba-link:hover {
+  background-size: 100% 1.5px;
+}
+
+.sba-dropdown {
+  animation: sba-dropdown-in 200ms cubic-bezier(0.22, 0.61, 0.36, 1);
+}
+@keyframes sba-dropdown-in {
+  from { opacity: 0; transform: translateY(-6px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+html { scroll-padding-top: 110px; }
+section { scroll-margin-top: 110px; }
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+/* Alliance Pathways Marquee */
+.sba-marquee-section {
+  padding: 11px 0;
+}
+.sba-marquee-track {
+  display: flex;
+  width: max-content;
+  align-items: center;
+  gap: 34px;
+  padding: 0 34px;
+  animation: sba-marquee 95s linear infinite;
+  will-change: transform;
+}
+.sba-marquee-section:hover .sba-marquee-track {
+  animation-play-state: paused;
+}
+.sba-marquee-dot {
+  width: 4px;
+  height: 4px;
+  border-radius: 50%;
+  background-color: #D4AF37;
+  flex-shrink: 0;
+}
+.sba-marquee-text {
+  font-family: var(--font-body);
+  font-weight: 500;
+  font-size: 13px;
+  color: #F6F3EB;
+  white-space: nowrap;
+  letter-spacing: 0.02em;
+  opacity: 0.92;
+}
+@media (max-width: 640px) {
+  .sba-marquee-section { padding: 8px 0; }
+  .sba-marquee-text { font-size: 11.5px; }
+  .sba-marquee-track { gap: 22px; padding: 0 22px; }
+}
+@keyframes sba-marquee {
+  from { transform: translateX(0); }
+  to { transform: translateX(-50%); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .sba-marquee-track {
+    animation: none;
+    flex-wrap: wrap;
+    width: 100%;
+    justify-content: center;
+    gap: 8px 20px;
+    padding: 4px 16px;
+  }
+}
+
+/* Pathway wavy line flow */
+.sba-wave-line {
+  animation: sba-wave-flow 2.6s linear infinite;
+}
+@keyframes sba-wave-flow {
+  from { stroke-dashoffset: 0; }
+  to { stroke-dashoffset: -24; }
+}

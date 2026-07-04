@@ -1,0 +1,54 @@
+{
+  "name": "ContactMessage",
+  "type": "object",
+  "properties": {
+    "full_name": {
+      "type": "string",
+      "title": "Full Name"
+    },
+    "email": {
+      "type": "string",
+      "format": "email",
+      "title": "Email"
+    },
+    "phone": {
+      "type": "string",
+      "title": "Phone"
+    },
+    "reason_for_contact": {
+      "type": "string",
+      "title": "Reason for Contact",
+      "enum": [
+        "Housing",
+        "Employment",
+        "Employer Staffing",
+        "Contractor Registration",
+        "Partnership",
+        "Community Resources",
+        "General Question"
+      ]
+    },
+    "message": {
+      "type": "string",
+      "title": "Message"
+    },
+    "status": {
+      "type": "string",
+      "title": "Status",
+      "enum": [
+        "new",
+        "reviewing",
+        "contacted",
+        "approved",
+        "declined",
+        "archived"
+      ],
+      "default": "new"
+    }
+  },
+  "required": [
+    "full_name",
+    "email",
+    "message"
+  ]
+}

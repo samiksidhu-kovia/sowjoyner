@@ -1,0 +1,76 @@
+{
+  "name": "EmployerRequest",
+  "type": "object",
+  "properties": {
+    "business_name": {
+      "type": "string",
+      "title": "Business Name"
+    },
+    "contact_name": {
+      "type": "string",
+      "title": "Contact Name"
+    },
+    "email": {
+      "type": "string",
+      "format": "email",
+      "title": "Email"
+    },
+    "phone": {
+      "type": "string",
+      "title": "Phone"
+    },
+    "business_location": {
+      "type": "string",
+      "title": "Business Location"
+    },
+    "industry": {
+      "type": "string",
+      "title": "Industry"
+    },
+    "staffing_need": {
+      "type": "string",
+      "title": "Staffing Need"
+    },
+    "number_of_workers_needed": {
+      "type": "number",
+      "title": "Number of Workers Needed"
+    },
+    "desired_start_date": {
+      "type": "string",
+      "format": "date",
+      "title": "Desired Start Date"
+    },
+    "placement_type": {
+      "type": "string",
+      "title": "Placement Type",
+      "enum": [
+        "Temporary",
+        "Permanent",
+        "Contract",
+        "Seasonal"
+      ]
+    },
+    "message": {
+      "type": "string",
+      "title": "Message"
+    },
+    "status": {
+      "type": "string",
+      "title": "Status",
+      "enum": [
+        "new",
+        "reviewing",
+        "contacted",
+        "approved",
+        "declined",
+        "archived"
+      ],
+      "default": "new"
+    }
+  },
+  "required": [
+    "business_name",
+    "contact_name",
+    "email"
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "name": "ResourceItem",
+  "type": "object",
+  "properties": {
+    "title": {
+      "type": "string",
+      "title": "Title"
+    },
+    "category": {
+      "type": "string",
+      "title": "Category",
+      "enum": [
+        "Transportation Assistance",
+        "Food Support",
+        "Wellness Services",
+        "Education",
+        "Mentorship",
+        "Financial Literacy",
+        "Career Development",
+        "Family Support",
+        "Community Outreach",
+        "Approved Partner Programs"
+      ]
+    },
+    "description": {
+      "type": "string",
+      "title": "Description"
+    },
+    "link": {
+      "type": "string",
+      "title": "Link"
+    },
+    "status": {
+      "type": "string",
+      "title": "Status",
+      "enum": [
+        "published",
+        "draft",
+        "archived"
+      ],
+      "default": "published"
+    }
+  },
+  "required": [
+    "title",
+    "category"
+  ]
+}

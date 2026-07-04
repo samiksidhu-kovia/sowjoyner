@@ -1,0 +1,61 @@
+{
+  "name": "WorkerProfile",
+  "type": "object",
+  "properties": {
+    "full_name": {
+      "type": "string",
+      "title": "Full Name"
+    },
+    "email": {
+      "type": "string",
+      "format": "email",
+      "title": "Email"
+    },
+    "phone": {
+      "type": "string",
+      "title": "Phone"
+    },
+    "city_state": {
+      "type": "string",
+      "title": "City / State"
+    },
+    "desired_category": {
+      "type": "string",
+      "title": "Desired Work Category"
+    },
+    "work_type_preference": {
+      "type": "string",
+      "title": "Work Type Preference"
+    },
+    "skills_experience": {
+      "type": "string",
+      "title": "Skills / Experience"
+    },
+    "certifications": {
+      "type": "string",
+      "title": "Certifications"
+    },
+    "availability": {
+      "type": "string",
+      "title": "Availability"
+    },
+    "status": {
+      "type": "string",
+      "title": "Status",
+      "enum": [
+        "new",
+        "reviewing",
+        "contacted",
+        "approved",
+        "declined",
+        "archived"
+      ],
+      "default": "new"
+    }
+  },
+  "required": [
+    "full_name",
+    "email",
+    "phone"
+  ]
+}

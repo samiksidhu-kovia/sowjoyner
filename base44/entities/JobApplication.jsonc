@@ -1,0 +1,53 @@
+{
+  "name": "JobApplication",
+  "type": "object",
+  "properties": {
+    "full_name": {
+      "type": "string",
+      "title": "Full Name"
+    },
+    "email": {
+      "type": "string",
+      "format": "email",
+      "title": "Email"
+    },
+    "phone": {
+      "type": "string",
+      "title": "Phone"
+    },
+    "job_title": {
+      "type": "string",
+      "title": "Job Title"
+    },
+    "job_id": {
+      "type": "string",
+      "title": "Job ID"
+    },
+    "experience_summary": {
+      "type": "string",
+      "title": "Experience Summary"
+    },
+    "availability": {
+      "type": "string",
+      "title": "Availability"
+    },
+    "status": {
+      "type": "string",
+      "title": "Status",
+      "enum": [
+        "new",
+        "reviewing",
+        "contacted",
+        "approved",
+        "declined",
+        "archived"
+      ],
+      "default": "new"
+    }
+  },
+  "required": [
+    "full_name",
+    "email",
+    "job_title"
+  ]
+}
